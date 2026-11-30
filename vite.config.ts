@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Currency Converter',
         short_name: 'Converter',
         description: 'Offline-first currency converter app',
-        theme_color: '#1a1a1a',
-        background_color: '#1a1a1a',
+        theme_color: '#ffffff',
+        background_color: '#f4f4f5',
         display: 'standalone',
         icons: [
           {
